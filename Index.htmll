@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi sitio institucional</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Mi sitio institucional</h1>
+        <p>Bienvenidos a nuestra página web</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="inicio">
+            <h2>Inicio</h2>
+            <p>Este es nuestro sitio institucional.</p>
+        </section>
+
+        <section id="nosotros">
+            <h2>Sobre nosotros</h2>
+            <p>Conocé más sobre nuestra institución.</p>
+        </section>
+
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <form>
+                <label>Nombre:</label>
+                <input type="text" placeholder="Tu nombre">
+
+                <label>Correo electrónico:</label>
+                <input type="email" placeholder="Tu correo">
+
+                <label>Mensaje:</label>
+                <textarea placeholder="Escribí tu mensaje"></textarea>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Mi sitio institucional - 2026</p>
+    </footer>
+
+</body>
+</html>
